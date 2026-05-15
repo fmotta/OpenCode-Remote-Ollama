@@ -4,14 +4,14 @@ Orchestrate work across multiple opencode instances and LLM models on different 
 
 Agents often cannot use models due to the lack of 'Tool' support within the model. 
 However, the model can be run locally or remotely and accessed using this tool
-Example usage within opencide (agent):
-    ollama-query to ask what is the capital of France
-    ollama-query with model gemma3n to write a poem
+Example usage within opencode (agent):
+` ollama-query to ask what is the capital of France 
+ollama-query with model gemma3n to write a poem`
 
 ## Nodes
 
 | Node | Description |
-|---|---|
+| --- | --- |
 | **Agent0** | An opencode instance running a tool-capable model (e.g. Claude, GPT). Has full access to bash, edit, write, grep, etc. This is the orchestrator. |
 | **Ollama0** | A remote server running `ollama serve` on another machine, hosting models that may lack tool-calling but have other strengths (creative writing, long-context analysis, uncensored responses). |
 
@@ -30,7 +30,7 @@ The `ollama-query` custom tool lets Agent0 call Ollama0 on demand. It reads a `.
 ## Files
 
 | File | Location | Purpose |
-|---|---|---|
+| --- | --- | --- |
 | `opencode.json` | `~/.config/opencode/opencode.json` | Global opencode config with dual providers |
 | `.env` | `~/.opencode/tools/.env` | Runtime config for remote Ollama (read per-query) |
 | `ollama-query.ts` | `~/.opencode/tools/ollama-query.ts` | Custom tool that calls remote Ollama API |
@@ -101,7 +101,7 @@ No restart needed.
 ## Environment Variables
 
 | Variable | Default | Description |
-|---|---|---|
+| --- | --- | --- |
 | `OC_OLLAMA_HOST` | `127.0.0.1` | Ollama server hostname/IP |
 | `OC_OLLAMA_PORT` | `11434` | Ollama server port |
 | `OC_OLLAMA_MODEL` | `llama3` | Default model name |
