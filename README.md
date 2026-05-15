@@ -1,4 +1,4 @@
-# OpenCode Multi-Model Architecture
+# OpenCode Multi-Node Multi-Model Architecture
 
 Orchestrate work across multiple opencode instances and LLM models on different machines.
 
