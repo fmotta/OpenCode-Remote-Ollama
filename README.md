@@ -2,6 +2,12 @@
 
 Orchestrate work across multiple opencode instances and LLM models on different machines.
 
+Agents often cannot use models due to the lack of 'Tool' support within the model. 
+However, the model can be run locally or remotely and accessed using this tool
+Example usage within opencide (agent):
+    ollama-query to ask what is the capital of France
+    ollama-query with model gemma3n to write a poem
+
 ## Nodes
 
 | Node | Description |
