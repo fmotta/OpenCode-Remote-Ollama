@@ -24,6 +24,7 @@ export default tool({
     prompt: tool.schema.string().describe("The prompt to send to Ollama"),
     model: tool.schema.string().optional().describe("Model to use (overrides .env default)"),
   },
+  returnsTo: "original",
   async execute(args) {
     const envPath = path.join(os.homedir(), ".opencode", "tools", ".env")
     const env = parseEnvFile(envPath)
